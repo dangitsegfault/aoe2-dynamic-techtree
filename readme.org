@@ -1,0 +1,67 @@
+#+TITLE: AoE2 Dynamic Tech Tree
+#+AUTHOR:
+#+STARTUP: overview
+
+* Overview
+
+An interactive, civilization-aware technology tree and bonus calculator for *Age of Empires II*.
+
+Unlike conventional technology trees, this tool aims to calculate adjusted resource costs based on civilization bonuses, team bonuses, and individually enabled bonuses.
+
+* Planned Features
+
+** Technology Tree
+- [ ] Interactive civilization technology trees
+- [ ] Civilization selection
+- [ ] Unit, building, and technology information
+
+** Bonus Configuration
+- [ ] Civilization bonus configuration
+- [ ] Individual bonus toggles
+- [ ] Team bonus configuration
+- [ ] Combined bonus calculations
+
+** Cost Calculator
+- [ ] Dynamic resource cost updates
+- [ ] Base cost versus modified cost breakdown
+- [ ] Explanations of applied bonuses
+
+* Technology Stack
+
+- TypeScript
+- Vite
+- HTML
+- CSS
+
+No frontend framework is planned initially.
+
+* Development
+
+** Requirements
+
+- Node.js
+- npm
+
+The structure may evolve as the project develops.
+
+* Design Goals
+
+- Accurate representation of in-game data.
+- Modular and maintainable bonus calculation logic.
+- Support for interactions between civilization and team bonuses.
+- Clear explanations of calculated costs.
+- Minimal dependencies.
+- Client-side execution without requiring a backend.
+
+* Disclaimer
+
+This is an independent community project and is not affiliated with, endorsed by, or sponsored by Microsoft or World's Edge.
+
+Age of Empires II and its associated assets and trademarks belong to their respective owners.
+
+* License
+
+This project is licensed under the MIT License.
+See the [[file:LICENSE][LICENSE]] file for details.
+
+To be determined.
