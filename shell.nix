@@ -10,6 +10,7 @@ pkgs.mkShell {
     nodejs
     python
     git
+    fish
   ];
 
   shellHook = ''
@@ -19,5 +20,7 @@ pkgs.mkShell {
       echo "Installing Python dependencies..."
       pip install --target .python-packages -r requirements.txt
     fi
+
+    exec fish
   '';
 }
